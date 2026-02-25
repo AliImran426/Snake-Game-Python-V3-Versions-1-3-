@@ -1,0 +1,36 @@
+This a try of Nokia type snake game.
+
+Updates V3:
+added theme selection window 
+added difficulty/speed selection window
+added starting screen
+added pause menu  
+added highscore counter
+
+Controls:
+arrow up
+arrow down 
+arrow left
+arrow right
+p for pause/resume
+
+Requirements for VS Code:
+
+import random
+import curses
+import time
+import os
+
+
+If getting a YELLOW line on imports 
+
+Fix:
+
+pip install random
+pip install curses 
+pip install time
+pip install os
+
+
+
+Hope you enjoy
